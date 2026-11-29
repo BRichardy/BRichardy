@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="860"
-     height="320"
-     viewBox="0 0 860 320"
+     height="360"
+     viewBox="0 0 860 360"
      role="img"
      aria-labelledby="title description">
 
-  <title id="title">Olá, eu sou o Ricardo</title>
+  <title id="title">Ricardo, de Salvador.</title>
 
   <desc id="description">
-    Desenvolvedor freelancer em Salvador, BA.
-    Crio apps, sistemas e sites com Flutter, React Native/Expo e TypeScript.
-    Gosto de interfaces bem cuidadas e animações que fazem sentido.
-    Apps, Web, Produto — brichard.dev/freelancer.
+    Freelancer. Faço sistema pequeno pra loja e prestador de serviço, aquele tipo de coisa que ainda vive em planilha.
+    Agora tô nisso com homologação de energia solar e com madeireira. Estudo SI na UFBA.
+    Fora do código: praia, umas partidas de Deadlock de vez em quando e torcendo pelo São Paulo, mesmo de Salvador.
   </desc>
 
   <style>
@@ -70,13 +69,6 @@
       animation-delay: 2.95s;
     }
 
-    .footer {
-      font-size: 16px;
-      font-weight: 500;
-      fill: #2f81f7;
-      animation-delay: 3.6s;
-    }
-
     @keyframes typing {
       from {
         opacity: 0;
@@ -129,34 +121,32 @@
       }
 
       .accent,
-      .cursor,
-      .footer {
+      .cursor {
         fill: #0969da;
       }
     }
   </style>
 
   <!-- Título: digitação individual por caractere -->
-  <text x="430" y="85" class="heading" xml:space="preserve"><tspan class="character" style="animation-delay:0.12s">O</tspan><tspan class="character" style="animation-delay:0.19s">l</tspan><tspan class="character" style="animation-delay:0.26s">á</tspan><tspan class="character" style="animation-delay:0.33s">,</tspan><tspan class="character" style="animation-delay:0.40s"> </tspan><tspan class="character" style="animation-delay:0.47s">e</tspan><tspan class="character" style="animation-delay:0.54s">u</tspan><tspan class="character" style="animation-delay:0.61s"> </tspan><tspan class="character" style="animation-delay:0.68s">s</tspan><tspan class="character" style="animation-delay:0.75s">o</tspan><tspan class="character" style="animation-delay:0.82s">u</tspan><tspan class="character" style="animation-delay:0.89s"> </tspan><tspan class="character" style="animation-delay:0.96s">o</tspan><tspan class="character" style="animation-delay:1.03s"> </tspan><tspan class="character accent" style="animation-delay:1.10s">R</tspan><tspan class="character accent" style="animation-delay:1.17s">i</tspan><tspan class="character accent" style="animation-delay:1.24s">c</tspan><tspan class="character accent" style="animation-delay:1.31s">a</tspan><tspan class="character accent" style="animation-delay:1.38s">r</tspan><tspan class="character accent" style="animation-delay:1.45s">d</tspan><tspan class="character accent" style="animation-delay:1.52s">o</tspan><tspan class="cursor" dx="6">|</tspan></text>
+  <text x="430" y="85" class="heading" xml:space="preserve"><tspan class="character accent" style="animation-delay:0.12s">R</tspan><tspan class="character accent" style="animation-delay:0.19s">i</tspan><tspan class="character accent" style="animation-delay:0.26s">c</tspan><tspan class="character accent" style="animation-delay:0.33s">a</tspan><tspan class="character accent" style="animation-delay:0.40s">r</tspan><tspan class="character accent" style="animation-delay:0.47s">d</tspan><tspan class="character accent" style="animation-delay:0.54s">o</tspan><tspan class="character" style="animation-delay:0.61s">,</tspan><tspan class="character" style="animation-delay:0.68s"> </tspan><tspan class="character" style="animation-delay:0.75s">d</tspan><tspan class="character" style="animation-delay:0.82s">e</tspan><tspan class="character" style="animation-delay:0.89s"> </tspan><tspan class="character" style="animation-delay:0.96s">S</tspan><tspan class="character" style="animation-delay:1.03s">a</tspan><tspan class="character" style="animation-delay:1.10s">l</tspan><tspan class="character" style="animation-delay:1.17s">v</tspan><tspan class="character" style="animation-delay:1.24s">a</tspan><tspan class="character" style="animation-delay:1.31s">d</tspan><tspan class="character" style="animation-delay:1.38s">o</tspan><tspan class="character" style="animation-delay:1.45s">r</tspan><tspan class="character" style="animation-delay:1.52s">.</tspan><tspan class="cursor" dx="6">|</tspan></text>
 
-  <!-- Apresentação -->
-  <text x="430" y="145" class="description reveal line-1">
-    Desenvolvedor freelancer em Salvador, BA.
-  </text>
+  <g class="reveal line-1">
+    <text x="430" y="145" class="description">Freelancer. Faço sistema pequeno pra loja e prestador de serviço,</text>
+    <text x="430" y="173" class="description">aquele tipo de coisa que ainda vive em planilha.</text>
+  </g>
 
-  <text x="430" y="180" class="description reveal line-2">
-    Crio apps, sistemas e sites com Flutter, React Native/Expo e TypeScript.
-  </text>
+  <g class="reveal line-2">
+    <text x="430" y="215" class="description">Agora tô nisso com homologação de energia solar e com madeireira.</text>
+    <text x="430" y="243" class="description">Estudo SI na UFBA.</text>
+  </g>
 
-  <text x="430" y="215" class="description reveal line-3">
-    Gosto de interfaces bem cuidadas e animações que fazem sentido.
-  </text>
-
-  <!-- Especialidades e endereço -->
-  <text x="430" y="267" class="footer reveal" xml:space="preserve">Apps · Web · Produto  —  brichard.dev/freelancer</text>
+  <g class="reveal line-3">
+    <text x="430" y="285" class="description">Fora do código: praia, umas partidas de Deadlock de vez em quando</text>
+    <text x="430" y="313" class="description">e torcendo pelo São Paulo, mesmo de Salvador.</text>
+  </g>
 
   <!--
-    Duração total: 4,15 segundos.
+    Duração total: ~3,5 segundos.
     O cursor pisca quatro vezes e permanece visível.
     Todas as animações executam uma única sequência.
     Sem JavaScript, fontes ou recursos externos.
