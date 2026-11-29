@@ -6,12 +6,6 @@
 
 <!-- github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
 
-<h1 align="center">Ricardo Resende</h1>
-
-<p align="center">
-  Desenvolvedor freelancer · Salvador, Bahia · Sistemas de Informação na UFBA
-</p>
-
 <p align="center">
   <a href="https://brichard.dev/freelancer">Portfólio freelancer</a>
   ·
@@ -23,10 +17,7 @@
 ---
 
 <p align="center">
-  <img src="assets/sobre.svg" width="860" alt="Sobre Ricardo Resende">
-</p>
-<p align="center">
-  <a href="https://brichard.dev/freelancer">brichard.dev/freelancer</a>
+  <img src="assets/sobre.svg" width="860" alt="Ricardo, de Salvador.">
 </p>
 
 ## Tecnologias
