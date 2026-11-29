@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <img src="assets/sobre.svg" width="860" alt="Ricardo, de Salvador.">
+  <img src="assets/sobre.svg" width="860" alt="Ricardo Resende">
 </p>
 
 ## Tecnologias
