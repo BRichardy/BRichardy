@@ -5,12 +5,12 @@
      role="img"
      aria-labelledby="title description">
 
-  <title id="title">Ricardo, de Salvador.</title>
+  <title id="title">Ricardo Resende</title>
 
   <desc id="description">
-    Freelancer. Faço sistema pequeno pra loja e prestador de serviço, aquele tipo de coisa que ainda vive em planilha.
-    Agora tô nisso com homologação de energia solar e com madeireira. Estudo SI na UFBA.
-    Fora do código: praia, umas partidas de Deadlock de vez em quando e torcendo pelo São Paulo, mesmo de Salvador.
+    Desenvolvedor freelancer em Salvador, focado em apps e sistemas web para pequenos negócios.
+    Trabalho com Flutter, React Native e TypeScript, do protótipo ao produto publicado, com atenção especial à interface e à experiência de quem usa.
+    Estudante de Sistemas de Informação na UFBA.
   </desc>
 
   <style>
@@ -42,7 +42,7 @@
       fill: #2f81f7;
       font-weight: 400;
       opacity: 0;
-      animation: blink 0.6s step-end 1.6s 4 forwards;
+      animation: blink 0.6s step-end 1.18s 4 forwards;
     }
 
     .description {
@@ -127,29 +127,22 @@
     }
   </style>
 
-  <!-- Título: digitação individual por caractere -->
-  <text x="430" y="85" class="heading" xml:space="preserve"><tspan class="character accent" style="animation-delay:0.12s">R</tspan><tspan class="character accent" style="animation-delay:0.19s">i</tspan><tspan class="character accent" style="animation-delay:0.26s">c</tspan><tspan class="character accent" style="animation-delay:0.33s">a</tspan><tspan class="character accent" style="animation-delay:0.40s">r</tspan><tspan class="character accent" style="animation-delay:0.47s">d</tspan><tspan class="character accent" style="animation-delay:0.54s">o</tspan><tspan class="character" style="animation-delay:0.61s">,</tspan><tspan class="character" style="animation-delay:0.68s"> </tspan><tspan class="character" style="animation-delay:0.75s">d</tspan><tspan class="character" style="animation-delay:0.82s">e</tspan><tspan class="character" style="animation-delay:0.89s"> </tspan><tspan class="character" style="animation-delay:0.96s">S</tspan><tspan class="character" style="animation-delay:1.03s">a</tspan><tspan class="character" style="animation-delay:1.10s">l</tspan><tspan class="character" style="animation-delay:1.17s">v</tspan><tspan class="character" style="animation-delay:1.24s">a</tspan><tspan class="character" style="animation-delay:1.31s">d</tspan><tspan class="character" style="animation-delay:1.38s">o</tspan><tspan class="character" style="animation-delay:1.45s">r</tspan><tspan class="character" style="animation-delay:1.52s">.</tspan><tspan class="cursor" dx="6">|</tspan></text>
+  <!-- Titulo digitacao individual por caractere -->
+  <text x="430" y="85" class="heading" xml:space="preserve"><tspan class="character accent" style="animation-delay:0.12s">R</tspan><tspan class="character accent" style="animation-delay:0.19s">i</tspan><tspan class="character accent" style="animation-delay:0.26s">c</tspan><tspan class="character accent" style="animation-delay:0.33s">a</tspan><tspan class="character accent" style="animation-delay:0.40s">r</tspan><tspan class="character accent" style="animation-delay:0.47s">d</tspan><tspan class="character accent" style="animation-delay:0.54s">o</tspan><tspan class="character" style="animation-delay:0.61s"> </tspan><tspan class="character" style="animation-delay:0.68s">R</tspan><tspan class="character" style="animation-delay:0.75s">e</tspan><tspan class="character" style="animation-delay:0.82s">s</tspan><tspan class="character" style="animation-delay:0.89s">e</tspan><tspan class="character" style="animation-delay:0.96s">n</tspan><tspan class="character" style="animation-delay:1.03s">d</tspan><tspan class="character" style="animation-delay:1.10s">e</tspan><tspan class="cursor" dx="6">|</tspan></text>
 
   <g class="reveal line-1">
-    <text x="430" y="145" class="description">Freelancer. Faço sistema pequeno pra loja e prestador de serviço,</text>
-    <text x="430" y="173" class="description">aquele tipo de coisa que ainda vive em planilha.</text>
+    <text x="430" y="145" class="description">Desenvolvedor freelancer em Salvador, focado em apps</text>
+    <text x="430" y="173" class="description">e sistemas web para pequenos negócios.</text>
   </g>
 
   <g class="reveal line-2">
-    <text x="430" y="215" class="description">Agora tô nisso com homologação de energia solar e com madeireira.</text>
-    <text x="430" y="243" class="description">Estudo SI na UFBA.</text>
+    <text x="430" y="215" class="description">Trabalho com Flutter, React Native e TypeScript,</text>
+    <text x="430" y="243" class="description">do protótipo ao produto publicado, com atenção especial</text>
+    <text x="430" y="271" class="description">à interface e à experiência de quem usa.</text>
   </g>
 
   <g class="reveal line-3">
-    <text x="430" y="285" class="description">Fora do código: praia, umas partidas de Deadlock de vez em quando</text>
-    <text x="430" y="313" class="description">e torcendo pelo São Paulo, mesmo de Salvador.</text>
+    <text x="430" y="313" class="description">Estudante de Sistemas de Informação na UFBA.</text>
   </g>
-
-  <!--
-    Duração total: ~3,5 segundos.
-    O cursor pisca quatro vezes e permanece visível.
-    Todas as animações executam uma única sequência.
-    Sem JavaScript, fontes ou recursos externos.
-  -->
 
 </svg>
